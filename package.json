@@ -1,0 +1,13 @@
+{
+  "name": "lijinheng-cyber-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

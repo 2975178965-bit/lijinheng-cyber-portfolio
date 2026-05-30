@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="李金恒的赛博风个人介绍网站，展示物联网工程、AI 工具、微信小程序、家教服务与项目作品。"
+    />
+    <title>李金恒 | 赛博个人主页</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div class="scanline"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="李金恒个人主页">
+        <span class="brand-mark">LJH</span>
+        <span>李金恒</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#skills">技能</a>
+        <a href="#projects">项目</a>
+        <a href="#tutor">家教</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">IoT Engineer / AI Tools / Vibe Coding</p>
+          <h1>李金恒</h1>
+          <p class="hero-subtitle">
+            莆田学院物联网工程专业大四本科生，关注 AI 工具、微信小程序、MQTT 通信、自动化工作流与高效学习。
+          </p>
+          <div class="hero-actions" aria-label="主要操作">
+            <a class="btn primary" href="#projects">查看项目</a>
+            <a class="btn ghost" href="mailto:lolljh@qq.com">联系我</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="个人状态面板">
+          <div class="panel-top">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="avatar-frame">
+            <div class="avatar-glow">李</div>
+          </div>
+          <p class="panel-name">李金恒 / lolljh</p>
+          <p>个人主页、作品集、家教介绍、技术能力展示。</p>
+          <div class="status-grid">
+            <span>本科毕业设计</span>
+            <strong>进行中</strong>
+            <span>方向</span>
+            <strong>物联网 + 小程序</strong>
+            <span>协作工具</span>
+            <strong>Codex / Cursor</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>关于我</h2>
+        </div>
+        <p class="wide-text">
+          我是李金恒，目前是莆田学院物联网工程专业大四本科生。平时兼职做家教老师，也持续探索 AI 编程工具、
+          GitHub 协作、Mac 与 Windows 跨平台工作流，以及物联网项目中的传感器数据调试与 MQTT 通信。
+        </p>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Stack</p>
+          <h2>技能栈</h2>
+        </div>
+        <div class="tag-grid">
+          <span>React</span>
+          <span>Vite</span>
+          <span>微信小程序</span>
+          <span>MQTT</span>
+          <span>传感器调试</span>
+          <span>Git / GitHub</span>
+          <span>Codex</span>
+          <span>Cursor</span>
+          <span>自动化工作流</span>
+          <span>论文辅助修改</span>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Work</p>
+          <h2>项目展示</h2>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <span class="card-code">01</span>
+            <h3>物联网毕业设计系统</h3>
+            <p>围绕传感器数据采集、MQTT 接收与发布、微信小程序展示等模块整理系统功能与运行截图。</p>
+          </article>
+          <article class="card">
+            <span class="card-code">02</span>
+            <h3>微信小程序调试</h3>
+            <p>关注设备数据展示、页面交互、运行截图记录和适合毕业设计说明书的图文表达。</p>
+          </article>
+          <article class="card">
+            <span class="card-code">03</span>
+            <h3>AI 工具链实践</h3>
+            <p>持续使用 Codex、Cursor、GitHub 和自动化工具，提升项目开发、论文修改和资料整理效率。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="tutor" class="section split">
+        <div>
+          <p class="eyebrow">Tutor</p>
+          <h2>家教服务</h2>
+          <p>
+            我平时兼职做家教老师，适合需要耐心讲解、学习规划和阶段反馈的学生。可围绕基础巩固、作业辅导、
+            学习习惯建立与阶段复盘进行支持。
+          </p>
+        </div>
+        <div class="service-list">
+          <span>一对一讲解</span>
+          <span>学习计划</span>
+          <span>作业辅导</span>
+          <span>阶段反馈</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Gallery</p>
+          <h2>照片轮播</h2>
+        </div>
+        <div class="carousel" aria-label="个人照片轮播">
+          <button class="icon-btn" type="button" data-carousel="prev" aria-label="上一张">‹</button>
+          <div class="photo-card" data-photo-card>
+            <div class="photo-placeholder" data-photo-initial>01</div>
+            <p data-photo-caption>个人照片占位：后续替换为你的真实照片</p>
+          </div>
+          <button class="icon-btn" type="button" data-carousel="next" aria-label="下一张">›</button>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>联系我</h2>
+          <p>欢迎通过邮箱、GitHub 或抖音主页联系我。简历按钮已预留，后续放入 PDF 后即可下载。</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:lolljh@qq.com">lolljh@qq.com</a>
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.douyin.com/" target="_blank" rel="noreferrer">抖音主页</a>
+          <a href="./resume.pdf">下载简历</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 李金恒. Built for a cyber personal portfolio.</p>
+    </footer>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
